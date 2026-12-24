@@ -1,0 +1,5 @@
+fair-torch
+Copyright 2026 Jon Blanchard
+
+This product is a PyTorch port of FaIR (https://github.com/OMS-NetZero/FAIR),
+Copyright the FaIR authors, licensed under the Apache License 2.0.

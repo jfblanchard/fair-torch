@@ -1,0 +1,5 @@
+fair==2.2.5
+torch>=2.4
+numpy
+pandas
+matplotlib
