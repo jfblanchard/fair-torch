@@ -95,8 +95,7 @@ future work since science throughput is already sufficient.
 ## GPU memory and the shared desktop
 
 This machine's RTX 3060 also drives the display. Baseline VRAM usage before any compute
-is ~5.5 GB (Xorg 0.9 GB, a resident speech-to-text torch model 2 GB, browser, KDE,
-misc). Compute headroom is ~6 GB, not 12. An earlier unguarded scaling test at k=64
+is ~5.5 GB. Compute headroom is ~6 GB, not 12. An earlier unguarded scaling test at k=64
 (377k members, ~10.3 GB estimated) pushed total VRAM past the ceiling; the display
 server starved and the desktop crashed before torch could raise a clean OOM. Two
 structural memory costs scale with member count and were the main drivers:
