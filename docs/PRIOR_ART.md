@@ -11,4 +11,4 @@ Closest work:
 
 What ours adds: a faithful PyTorch port of the full FaIR 2.2.5 forward model (meinshausen2020 forcing, Thornhill2021 methane chemistry, 3-layer EBM), validated against the numpy reference at 3.4e-7 K (fp64) across 7 scenarios x 841 calibration1.4.1 members, ~83x faster, 1M members in ~70 s. Differentiable by construction (not yet exercised for gradient calibration).
 
-Caveat: GitHub code search returned nothing, and private or unindexed work can't be ruled out. Say "no published port found as of 2026-12-23", not "first".
+Caveat: GitHub code search returned nothing, and private or unindexed work can't be ruled out.
